@@ -1,0 +1,14 @@
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.AssemblyInfoInputs.cache
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.AssemblyInfo.cs
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.csproj.CoreCompileInputs.cache
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\bin\Debug\net10.0\CSC180_Week14_Assignment.exe
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\bin\Debug\net10.0\CSC180_Week14_Assignment.deps.json
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\bin\Debug\net10.0\CSC180_Week14_Assignment.runtimeconfig.json
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\bin\Debug\net10.0\CSC180_Week14_Assignment.dll
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\bin\Debug\net10.0\CSC180_Week14_Assignment.pdb
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.dll
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\refint\CSC180_Week14_Assignment.dll
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.pdb
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\CSC180_Week14_Assignment.genruntimeconfig.cache
+C:\Users\i8222\GitHub\CSC180_Week14_Assignment\obj\Debug\net10.0\ref\CSC180_Week14_Assignment.dll
